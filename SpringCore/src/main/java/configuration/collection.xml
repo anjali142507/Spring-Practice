@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xmlns:p="http://www.springframework.org/schema/p"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+      <bean name="emp" class="com.SpringCollection.Employee">
+      
+         <property name="name" value="Manas"/>
+         <property name="phone">
+           <list>
+             <value>9171907565</value>
+             <value>9827242190</value>
+             <value>9098581785</value> 
+            <!--  <null/> -->
+           </list>
+         </property>
+         
+         <property name="address">
+            <set>
+               <value>Didwana</value>
+               <value>Mumbai</value>
+               <value>Delhi</value>            
+            </set>
+         </property>
+         
+         <property name="courses">
+             <map>
+                <entry key="Java" value="3months"></entry>
+                <entry key="DSA" value="6months"></entry>
+                <entry key="Spring" value="1.5months"></entry>
+             </map>
+           
+         </property>
+         <property name="props">
+               <props>
+                  <prop key="Anjali">Java Developer</prop>
+                  <prop key="Shadab">Mern Stack Developer</prop>
+                  <prop key="Sonam">Full Stack Developer</prop>
+               </props>
+         </property>
+         
+      </bean>
+
+</beans>
